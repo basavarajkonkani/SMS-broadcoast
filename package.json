@@ -1,0 +1,16 @@
+{
+  "name": "school-comm-platform",
+  "version": "1.0.0",
+  "description": "A complete SMS broadcasting web application for sending bulk SMS messages to organized contact groups.",
+  "main": "test-sms.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.2"
+  }
+}
